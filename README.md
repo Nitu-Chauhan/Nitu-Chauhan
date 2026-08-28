@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Nitu Chauhan! 👋
 
-<!--
-**Nitu-Chauhan/Nitu-Chauhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate **BCA Student** and an aspiring **Full Stack Developer** from India. I love building web applications and exploring modern web technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Skills
+- **Frontend:** HTML5, CSS3, JavaScript (ES6)
+- **Backend:** Node.js, Express (Learning)
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+### 🚀 Projects & Learning
+- 🌐 [My Live Portfolio & Resume](https://github.io) - Built using HTML and CSS.
+- 🧠 Currently deep diving into advanced JavaScript and backend engineering.
+
+---
+
+### 📬 Connect with me
+- **Email:** munnachauhan9598@gmail.com
+-
