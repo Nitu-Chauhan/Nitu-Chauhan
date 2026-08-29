@@ -12,10 +12,10 @@ I am a passionate **BCA Student** and an aspiring **Full Stack Developer** from 
 ---
 
 ### 🚀 Projects & Learning
-- 🌐 [My Live Portfolio & Resume](https://github.io) - Built using HTML and CSS.
+-  🌐 [My Live Portfolio](https://github.io) - Built using HTML and CSS.
+- 🛍️ [My E-Commerce Shopping Website](https://github.io) - Built using HTML and CSS.
+-
 - 🧠 Currently deep diving into advanced JavaScript and backend engineering.
-
----
 
 ### 📬 Connect with me
 - **Email:** munnachauhan9598@gmail.com
